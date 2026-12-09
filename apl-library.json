@@ -1,20 +1,20 @@
 {
-  "name": "dawg_python",
-  "package": "DAWG-Python",
-  "version": "1.0.0",
-  "title": "مكتبة dawg_python — مكتبة dawg_python للغة APL للغة APL",
-  "description": "مكتبة dawg_python للغة APL. كلمات عربية للغة APL تلف حزمة dawg_python.",
-  "entry": "dawg_python_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "DAWG-Python"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dawg_python"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dawg_python"
+ "name": "dawg_python",
+ "package": "DAWG-Python",
+ "version": "1.0.0",
+ "title": "مكتبة dawg_python للغة APL",
+ "description": "مكتبة dawg_python للغة APL. كلمات عربية للغة APL تلف حزمة dawg_python.",
+ "entry": "dawg_python_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "DAWG-Python"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dawg_python"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dawg_python"
 }
