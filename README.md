@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة dawg_python للغة APL
 
 مكتبة dawg_python للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dawg_python`.
